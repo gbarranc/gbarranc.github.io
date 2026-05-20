@@ -33,7 +33,7 @@ real time end effector positioning that is visualized in a 3D environment. More 
 done to allow for inverse kinematics. 
 
 
-A) Final cad model with 50 unique parts (~170 mated parts)
+A) Final cad model with 50 unique parts (~155 mated parts)
 
 B) 3D printed assembly
 
