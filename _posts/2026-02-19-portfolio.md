@@ -26,7 +26,7 @@ C) Python visualizer
 
 ## RoboJackets: RoboNav ARM Project:
 Feb 2026 – Present
-![RBN Pic 1](/images/CY_02.png)
+![RBN Pic 1](/images/RoboNav.png)
 Contributing to the Mars Rover Competition on arm dynamics and gearbox design.
 Developed parametric Excel and python tools that takes design constraints — gear ratio, pin count,
 and radii — and outputs an optimized cycloidal gearbox geometry, including basic analysis
