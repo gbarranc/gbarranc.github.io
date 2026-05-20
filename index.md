@@ -1,7 +1,7 @@
 ---
 layout: home
 ---
-![placeholder for headshot](/images/Yosemite.JPG)
+![placeholder for headshot](/images/Rpres.JPG)
 
 ## Description
 My name is Gael Barranco. I am a third year Mechancial Engineer student at Georgia Tech. 
