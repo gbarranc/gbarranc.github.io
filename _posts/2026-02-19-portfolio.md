@@ -4,6 +4,24 @@ author: Gael Barranco
 ---
 
 
+
+## RoboJackets: RoboNav ARM Project:
+Feb 2026 – Present
+![RBN Pic 1](/images/RoboNav.png)
+Contributing to the Mars Rover Competition on arm dynamics and gearbox design.
+Developed parametric Excel and python tools that takes design constraints — gear ratio, pin count,
+and radii — and outputs an optimized cycloidal gearbox geometry, including basic analysis
+of stress concentrations on the tooth profile under load (B). Ran FEA on the
+cycloidal drive to validate and optimize it for manufacturing (A). Created engineering drawings for cycloidal to send to manufacturer. Currently leading differential wrist team in design and analysis (C-E)
+
+
+[Design Review of Analysis (slides 18-24)](https://drive.google.com/file/d/1elEZJJ-nkI1MZeKElRjXvKyfIxvkX0Cr/view?usp=sharing)
+
+[Submitted drawings](https://drive.google.com/file/d/109wfdZC5IjmDbkAdSbmBpwZIOInhEQtf/view?usp=sharing)
+
+[Cycloid Builder]({% link _posts/2026-03-12-CYCode.md %})
+
+
 ## Princess Bubblegum:
 Dec 2025-Present
 ![PB Pic 1](/images/PB_02.png)
@@ -24,22 +42,6 @@ C) Python visualizer
 [Primary Logic (static example)]({% link _posts/2026-03-12-PBCode.md %})
 
 
-## RoboJackets: RoboNav ARM Project:
-Feb 2026 – Present
-![RBN Pic 1](/images/RoboNav.png)
-Contributing to the Mars Rover Competition on arm dynamics and gearbox design.
-Developed parametric Excel and python tools that takes design constraints — gear ratio, pin count,
-and radii — and outputs an optimized cycloidal gearbox geometry, including basic analysis
-of stress concentrations on the tooth profile under load. Ran FEA on the
-cycloidal drive to validate and optimize it for manufacturing. Created engineering drawings for cycloidal to send to manufacturer.
-
-
-[Design Review of Analysis (slides 18-24)](https://drive.google.com/file/d/1elEZJJ-nkI1MZeKElRjXvKyfIxvkX0Cr/view?usp=sharing)
-
-[Submitted drawings](https://drive.google.com/file/d/109wfdZC5IjmDbkAdSbmBpwZIOInhEQtf/view?usp=sharing)
-
-[Cycloid Builder]({% link _posts/2026-03-12-CYCode.md %})
-
 ## 3D Printed Metal Heat Exchangers:
 Dec 2023 – Dec 2025
 ![PB Pic 1](/images/Poster.png)
@@ -52,6 +54,7 @@ waxes to create a cell that stabilizes temperatures during transient thermal cyc
 Presented work at the SHPE national convention in Fall 2025.
 
 [Team Website](https://volweb2.utk.edu/~pbarnet3/)
+
 
 ## Wearable I:
 Sept 2024 – Nov 2024:
