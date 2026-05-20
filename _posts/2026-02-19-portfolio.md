@@ -39,6 +39,8 @@ B) 3D printed assembly
 
 C) Python visualizer
 
+[Gearbox Youtube Short](https://www.youtube.com/shorts/ffG9lSJo3ZE)
+
 [Primary Logic (static example)]({% link _posts/2026-03-12-PBCode.md %})
 
 
