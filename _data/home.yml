@@ -4,6 +4,9 @@ navbar_entries:
     
   - title: Portfolio
     url: portfolio
+
+  - title: employment
+    url: titles
     
   - title: Travel
     url: travel

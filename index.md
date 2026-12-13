@@ -1,13 +1,14 @@
 ---
 layout: home
 ---
-![placeholder for headshot](/images/Yosemite.JPG)
+![placeholder for headshot](/images/covershot.JPG)
 
 ## Description
-My name is Gael Barranco. I'm a third-year mechanical engineering student at Georgia Tech. 
-I hope to pursue space robotics research in the future, with the goal of earning a master's degree or higher.
-Aside from that, I like to aimlessly walk around and eat at hole in the wall restaurants.
-Hopefully this website will provide a good idea of my story.
+My name is Gael Barranco. I'm a fourth-year mechanical engineering student at Georgia Tech. 
+I hope to pursue space robotics research in the future, with the goal of earning a master's degree in autonomous systems.
+
+Outside of school, I like to take public transportation and try out new resturants.
+Hopefully this website provides a better idea of my story.
   
 ## Contacts
 Mobile: +1                                (615)-295-3818
