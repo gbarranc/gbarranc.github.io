@@ -7,7 +7,7 @@ layout: home
 My name is Gael Barranco. I'm a fourth-year mechanical engineering student at Georgia Tech. 
 I hope to pursue space robotics research in the future, with the goal of earning a master's degree in autonomous systems.
 
-Outside of school, I like to take public transportation and try out new resturants.
+Outside of school, I like to take public transportation, try out new resturants, and ride my motorcycle.
 Hopefully this website provides a better idea of my story.
   
 ## Contacts
