@@ -41,16 +41,24 @@ The CFD did not stop here, as immediately after, I was roped into analyzing pipe
 
 # Term III
 
-Buzzwords include: San Diego again,
+Buzzwords include: San Diego again, modal analysis, more CFD, genetic algorithms, travel, and saying goodbye.
 
 
+My third and final term with ATA! 
 
+Bulletpoints for now since im still actively in it.
 
 
 ●	Created correlation models of aerospace vehicles and ran normal modes contributing to ground vibration testing. Implemented bolt modelling technique which uses 30% less elements with a 1% difference in natural frequencies.
+
 ●	Developed test fixture simulation, determining frequencies and tuning design to increase natural frequencies by 20% to meet mission requirements.
+
 ●	Generated load spectra for modal shakers on customer sites, contributing to data acquisition in modal testing (Sine sweep, multi-sine, random vibration).
+
 ●	Processed accelerometer time data into the frequency domain to solve for mode shapes at customer site.
+
 ●	Designed gimbal mount for fiberscope in SolidWorks that controls rotation with 0.1° of precision in 4 degrees of freedom.
+
 ●	Contributed to development of composite matrix network modelling repository by refactoring subprocesses in terms of generating solid matrix and automated redundant tasks to be instantaneous.
+
 ●	Simulated proof pressure test case of vessel, flagging potential failure points related to ground support equipment.
